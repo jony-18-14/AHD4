@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monarch | Archivo de Kaijus</title>
+  <link rel="stylesheet" href="tyles.css">
+</head>
+<nav class="navbar">
+  <div class="navbar-container">
+    <!-- Logotipo de Godzilla por URL -->
+    <a href="#" class="navbar-logo">
+      <img src="https://upload.wikimedia.org/wikipedia/en/9/94/Godzilla_English_Logo.png" alt="Godzilla Logo" class="godzilla-logo-img">
+    </a>
+
+    <!-- Enlaces de navegación -->
+    <ul class="navbar-links">
+      <li><a href="#" class="active">Archivo</a></li>
+
+    </ul>
+  </div>
+</nav>
+<body>
+  <header class="hero">
+    <h1>Proyecto Monarch: Archivo Godzilla</h1>
+    <p>Sistema de gestión de Kaijus basado en TypeScript y POO</p>
+  </header>
+
+  <main class="container">
+    <!-- Formulario para agregar monstruo usando POO -->
+    <section class="form-section">
+      <h2>Registrar Nuevo Kaiju</h2>
+      <form id="kaiju-form">
+        <input type="text" id="name" placeholder="Nombre (ej. Kong)" required>
+        <input type="text" id="category" placeholder="Categoría (ej. Titán Alfa)" required>
+        <input type="number" id="powerLevel" placeholder="Nivel de Poder (1-100)" min="1" max="100" required>
+        <input type="text" id="image" placeholder="URL de la imagen" required>
+        <button type="submit">Registrar Kaiju</button>
+      </form>
+    </section>
+
+    
+
+  <script type="module" src="app.js"></script>
+</body>
+<!-- Insignia flotante inferior derecha -->
+<div class="bottom-right-badge">
+  <img src="https://replaytoys.com/cdn/shop/files/joinourteamnowSendyourresumetobirmingham_replaytoys.com-2026-01-28T132609.123.png?v=1769628379" alt="Replay Toys Badge">
+</div>
+</html>
